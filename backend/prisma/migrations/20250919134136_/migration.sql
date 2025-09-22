@@ -1,0 +1,1 @@
+RENAME TABLE `userrole` TO `user_roles`;
